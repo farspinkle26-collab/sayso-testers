@@ -2,6 +2,7 @@
 
 Read AGENT_BRIEF.md first: its tools, rules and final report all apply.
 Only the goal changes: this run tests the courses, not sign-in or payment.
+Budget for this run: about 150 actions (this replaces the 30 in AGENT_BRIEF.md). Move through the first-run screens and the tour quickly; spend your actions on the lessons.
 
 - Out of scope: Google sign-in and purchases. Never sign in or buy. On "Sign in to Sayso"
   tap "Not now"; close every paywall with its X.
@@ -24,3 +25,4 @@ Only the goal changes: this run tests the courses, not sign-in or payment.
   ever stuck, and how did you get out.
 - Finish with your opinion: would you keep doing these lessons, and what would make you
   come back tomorrow?
+
